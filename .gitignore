@@ -1,0 +1,7 @@
+# only run.lua and dist/ are published. everything below stays local.
+main.lua
+config.lua
+loader.lua
+tools/
+PUSH.md
+README.md
